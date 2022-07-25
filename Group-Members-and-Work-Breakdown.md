@@ -5,7 +5,7 @@
 + Peter Romo
 # Monday
 ## Backend
-### Danny
+#### Danny
 + Set up database
 ### Peter
 + Build user auth
