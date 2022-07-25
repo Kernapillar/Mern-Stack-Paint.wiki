@@ -15,7 +15,6 @@ Welcome to the Mern-Stack-Paint wiki!
 
 ### post show page
 part 1
-![image](https://user-images.githubusercontent.com/103587019/180843949-794a9737-32c6-488f-8f61-549df54f9d8e.png)
-part 2
+](https://www.icloud.com/iclouddrive/0c68xv1g9rnebPINARUogTPkg#Screen_Shot_2022-07-25_at_10.55.51_AM)part 2
 ![image](https://user-images.githubusercontent.com/103587019/180844044-1391088d-6713-4aa0-b925-ac781cc6718c.png)
 
