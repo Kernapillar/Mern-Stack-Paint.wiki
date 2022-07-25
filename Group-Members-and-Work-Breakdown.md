@@ -1,3 +1,8 @@
+# Team Members
++ Alex Kern
++ Cindy Vuong
++ Danny Wallace
++ Peter Romo
 # Monday
 ## Backend
 ### Danny
