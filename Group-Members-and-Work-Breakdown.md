@@ -5,29 +5,20 @@
 + Peter Romo
 # Monday
 ## Backend
-+ Set up database (Danny)
-### Peter
-+ Build user auth
++ Set up database (**Danny**)
++ Build user auth (**Peter**)
 ## Frontend
-### Cindy  
-+ Wireframes for forms
-+ Start figuring out how to use Canvas API
-### Alex
-+ Create basic designs for pages
-+ Start figuring out how to use Canvas API
-
++ Wireframes for forms (**Alex & Cindy**)
++ Create basic designs for pages (**Alex & Cindy**)
++ Start figuring out how to use Canvas API (**Alex & Cindy**)
 
 # Tuesday
 ## Backend
-### Danny
-+ Build Post CRUD
-### Peter
-+ Get AWS file upload/pull working
-## Frontend
-### Cindy  
++ Build Post CRUD (**Danny**)
++ Get AWS file upload/pull working (**Peter**)
+## Frontend  
 + Build user auth
 + Build Post CRUD views
-### Alex
 + Polish page designs
 + Build Post CRUD views
 + Take Canvas state and convert to file
