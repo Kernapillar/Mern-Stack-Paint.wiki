@@ -17,9 +17,8 @@
 + Build Post CRUD (**Danny**)
 + Get AWS file upload/pull working (**Peter**)
 ## Frontend  
-+ Build user auth (**Cindy**)
++ Build User Auth (**Cindy**)
 + Build Post CRUD views (**Alex**)
-+ Polish page designs (**Alex**)
 + Take Canvas state and convert to file (**Alex & Cindy**)
 
 # Wednesday
@@ -27,8 +26,8 @@
 + Finish CRUD feature (**Danny**)
 + Build Tag CRUD (**Peter**)
 ## Frontend 
-+ Continue CRUD frontend (**Cindy**)
-+ Integration tests (**Alex**)
++ Continue Posts CRUD frontend (**Alex**)
++ Integration tests (**Cindy**)
 
 # Thursday
 ## Backend
@@ -37,8 +36,7 @@
 ## Frontend 
 + Add Tags to Views (**Alex & Cindy**)
 + Polish frontend (**Alex & Cindy**)
-
-# Friday
-+ ReadMe (**Everyone**)
-+ Heroku (**Everyone**)
-+ Finishing touches (**Everyone**)
+## Everyone
++ ReadMe 
++ Heroku
++ Finishing touches
