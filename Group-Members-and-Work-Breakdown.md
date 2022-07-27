@@ -18,23 +18,25 @@
 + Get AWS file upload/pull working (**Peter**)
 ## Frontend  
 + Build User Auth (**Cindy**)
-+ Build Post CRUD views (**Alex**)
-+ Take Canvas state and convert to file (**Alex & Cindy**)
++ Build Post CRUD views (**Cindy**)
++ Take Canvas state and convert to file (**Alex**)
 
 # Wednesday
 ## Backend
-+ Finish CRUD feature (**Danny**)
-+ Build Tag CRUD (**Peter**)
++ Finish Post CRUD feature (**Danny**)
++ Start Tag CRUD feature (**Danny**)
++ AWS with Canvas (**Peter**)
 ## Frontend 
-+ Continue Posts CRUD frontend (**Alex**)
-+ Integration tests (**Cindy**)
++ AWS with Canvas (**Alex**)
++ Add Tags to Views (**Cindy**)
++ Post Create view (**Cindy**)
 
 # Thursday
 ## Backend
-+ Search Bar (**Danny**)
-+ Finish Tag CRUD (**Peter**)
++ Finish Tag CRUD (**Danny**)
++ Search Bar (**Peter**)
 ## Frontend 
-+ Add Tags to Views (**Alex & Cindy**)
++ Integration tests (**Alex & Cindy**)
 + Polish frontend (**Alex & Cindy**)
 ## Everyone
 + ReadMe 
