@@ -5,7 +5,7 @@ Welcome to the Mern-Stack-Paint wiki!
 + [MVP list](Functionality-and-MVP)
 + [Background and Overview](background-and-overview)
 + [Group Members and Work Breakdown](Group-Members-and-Work-Breakdown)
-+ [Technical Hurdles](technical-hurdles)
++ [Technical Hurdles](Technologies-and-Technical-Challenges)
 
 
 ## Wireframes
